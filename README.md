@@ -1,7 +1,5 @@
 # Beyond Chatbots: How Generative AI and Agentic AI Automate Real-World Workflows
 
-![Generative AI and Agentic AI Workflow Automation](generative-ai-agentic-ai-workflow-automation.webp)
-
 ## Introduction
 
 Artificial intelligence is evolving beyond traditional chatbots that simply answer questions. Generative AI enables systems to create content, analyze information and generate meaningful responses, while Agentic AI takes these capabilities further by planning and executing tasks. For students and IT professionals exploring a [Gen AI & Agentic AI Course in Hyderabad](https://aimnxt.org/best-Generative-AI-training-institute-kukatpally-hyderabad.html), understanding these technologies is essential to developing intelligent applications that solve real-world business challenges.
